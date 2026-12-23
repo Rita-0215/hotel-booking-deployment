@@ -1,0 +1,298 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Microsoft JhengHei", Arial, sans-serif;
+    background-color: #f2f4ef;
+    color: #25483c;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 導覽列 */
+header {
+    background-color: #25483c;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #d5c49e;
+}
+
+/* 首頁歡迎區塊 */
+.hero {
+    flex: 1;
+    min-height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #e4ebe2, #f7f5ed);
+}
+
+.hero h1 {
+    font-size: 46px;
+    letter-spacing: 4px;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+.hero p {
+    line-height: 1.8;
+}
+
+.subtitle {
+    color: #718c7b;
+    font-size: 14px;
+    letter-spacing: 4px;
+}
+
+/* 按鈕 */
+.btn {
+    display: inline-block;
+    background-color: #25483c;
+    color: white;
+    padding: 14px 35px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover,
+.btn:focus,
+.btn:active {
+    background-color: #3c6958;
+    color: white;
+}
+
+.hero .btn {
+    margin-top: 20px;
+}
+
+/* 訂房頁面 */
+.booking-page {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.booking-card {
+    background-color: white;
+    width: 100%;
+    max-width: 550px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.booking-card h1,
+.booking-card > p {
+    text-align: center;
+}
+
+.booking-card h1 {
+    font-weight: bold;
+}
+
+.booking-card form {
+    margin-top: 30px;
+}
+
+/* 表單欄位 */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd5ce;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 16px;
+    background-color: #fafbf9;
+    color: #25483c;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #527d69;
+    box-shadow: 0 0 0 3px rgba(82, 125, 105, 0.15);
+}
+
+.booking-card .btn {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* 錯誤訊息 */
+.error {
+    color: #c0392b;
+    font-size: 14px;
+}
+
+.alert-danger {
+    font-size: 14px;
+    border-radius: 6px;
+}
+
+/* 返回首頁 */
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #527d69;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* 首頁訂房狀態區塊 */
+.booking-status {
+    padding: 60px 20px;
+}
+
+.booking-status h2 {
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #25483c;
+}
+
+/* 訂房統計卡片 */
+.status-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    border-top: 4px solid #527d69;
+    height: 100%;
+}
+
+.status-card h3 {
+    font-size: 18px;
+    color: #527d69;
+    margin-bottom: 15px;
+}
+
+.status-card p {
+    font-size: 36px;
+    font-weight: bold;
+    color: #25483c;
+    margin: 0;
+}
+
+/* 訂房紀錄表格 */
+.table-responsive {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    padding: 15px;
+}
+
+.booking-table {
+    margin-bottom: 0;
+    text-align: center;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.booking-table thead th {
+    background-color: #25483c;
+    color: white;
+    padding: 15px;
+}
+
+.booking-table tbody td {
+    padding: 15px;
+    color: #25483c;
+}
+
+/* 頁尾 */
+footer {
+    background-color: #25483c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* 手機版響應式設計 */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 10px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .booking-card {
+        padding: 25px;
+    }
+
+    .booking-status {
+        padding: 35px 15px;
+    }
+
+    .booking-status h2 {
+        font-size: 24px;
+    }
+
+    .status-card {
+        padding: 20px;
+    }
+
+    .status-card p {
+        font-size: 30px;
+    }
+
+    .booking-table {
+        font-size: 14px;
+    }
+}
