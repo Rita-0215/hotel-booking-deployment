@@ -21,10 +21,14 @@ database_url = os.environ.get('DATABASE_URL')
 
 if database_url:
 
-    # 相容 PostgreSQL 連線網址格式
+    # 明確指定使用 psycopg2 驅動程式
     if database_url.startswith('postgres://'):
         database_url = database_url.replace(
-            'postgres://', 'postgresql://', 1
+            'postgres://', 'postgresql+psycopg2://', 1
+        )
+    elif database_url.startswith('postgresql://'):
+        database_url = database_url.replace(
+            'postgresql://', 'postgresql+psycopg2://', 1
         )
 
     app.config['SQLALCHEMY_DATABASE_URI'] = database_url
